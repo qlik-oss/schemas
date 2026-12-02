@@ -11,6 +11,6 @@ The logic for creating and editing Qlik Talend Cloud Platform (QTCP) pipeline pr
 > Please install the official Qlik declarative-pipelines skills, as described in **"Using AI assistants to configure pipelines"** in the Qlik Help topic *Declarative pipelines*:
 > https://help.qlik.com/en-US/cloud-services/Subsystems/Hub/Content/Sense_Hub/DataIntegration/DeclarativePipelines/Declarative-pipelines-overview.htm#anchor-5
 >
-> Once installed, you can delete the local `.github/copilot-instructions.md or claude.md` files from the project folder — they are no longer needed.
+> Once installed, you can delete the local `.github/copilot-instructions.md` or `claude.md` files from the project folder — they are no longer needed.
 
 **Do not** create, edit, or validate QTCP YAML files using any rules that may have previously existed in this document. Do not paraphrase, shorten, or add to the message above — return it as-is, then stop.
